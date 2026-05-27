@@ -1,70 +1,145 @@
-# Getting Started with Create React App
+# 🏦 N7 Banking UI Assessment
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern and fully responsive banking website UI developed using **React.js** and **Tailwind CSS** as part of a frontend assessment.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+# 🚀 Features
 
-### `npm start`
+- Fully Responsive Design
+- Modern Banking UI
+- Reusable React Components
+- Tailwind CSS Styling
+- Mobile / Tablet / Desktop Support
+- Gradient Buttons & Glow Effects
+- Insights & Case Studies
+- Digital Banking UI
+- Core Banking UI
+- Responsive Footer
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# 🛠️ Tech Stack
 
-### `npm test`
+- React.js
+- Tailwind CSS
+- Lucide React Icons
+- JavaScript (ES6+)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+# 📂 Components Included
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+HeroSection.jsx
+SolutionsSection.jsx
+CoreBankingSection.jsx
+DigitalBankingSection.jsx
+InsightsSection.jsx
+FooterSection.jsx
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# 📦 Installation
 
-### `npm run eject`
+Clone the repository:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/your-username/n7-banking-ui.git
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Move into project folder:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd n7-banking-ui
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Install dependencies:
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Run the development server:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run dev
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# 📱 Responsive Design
 
-### Analyzing the Bundle Size
+The application is fully optimized for:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Mobile Devices
+- Tablets
+- Laptops
+- Desktop Screens
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# ✨ UI Highlights
 
-### Advanced Configuration
+- Responsive Grid Layouts
+- Smooth Hover Animations
+- Gradient Buttons
+- Glow Background Effects
+- Modern Dark Banking Theme
+- Reusable UI Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+# 📂 Folder Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── HeroSection.jsx
+│   ├── SolutionsSection.jsx
+│   ├── CoreBankingSection.jsx
+│   ├── DigitalBankingSection.jsx
+│   ├── InsightsSection.jsx
+│   ├── FooterSection.jsx
+│
+├── assets/
+│
+├── App.jsx
+├── main.jsx
+├── index.css
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# ⚙️ Dependencies
+
+```json
+{
+  "react": "^18",
+  "tailwindcss": "^3",
+  "lucide-react": "^latest"
+}
+```
+
+---
+
+# 🚀 Build For Production
+
+```bash
+npm run build
+```
+
+---
+
+# 👨‍💻 Developed For
+
+Frontend Development Assessment
+
+---
+
+# 📄 License
+
+MIT License
