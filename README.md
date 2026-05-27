@@ -97,6 +97,7 @@ The application is fully optimized for:
 src/
 │
 ├── components/
+│   ├── Navbar.jsx
 │   ├── HeroSection.jsx
 │   ├── SolutionsSection.jsx
 │   ├── CoreBankingSection.jsx
